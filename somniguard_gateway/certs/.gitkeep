@@ -1,0 +1,3 @@
+# This directory holds TLS certificates generated locally.
+# See README.md for the openssl commands to generate them.
+# No keys or certs are tracked in version control.

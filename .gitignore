@@ -1,0 +1,24 @@
+# TLS certificates and private keys — generate locally, never commit
+somniguard_gateway/certs/*.key
+somniguard_gateway/certs/*.crt
+somniguard_gateway/certs/*.pem
+somniguard_gateway/certs/*.csr
+somniguard_gateway/certs/*.srl
+
+# Compiled Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Firmware binary (large, generated from source)
+*.uf2
+
+
+# Environment & secrets
+.env
+*.env
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
